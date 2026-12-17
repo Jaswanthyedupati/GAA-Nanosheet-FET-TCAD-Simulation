@@ -1,0 +1,2 @@
+# Minimal dependency for metric extraction (standard library only required for extract_electrical_metrics.py)
+# Optional: numpy>=1.24.0

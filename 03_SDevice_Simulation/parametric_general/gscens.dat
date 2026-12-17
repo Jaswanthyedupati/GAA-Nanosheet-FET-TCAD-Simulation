@@ -1,0 +1,4 @@
+# --- scenarios properties
+scenario default static expression ""
+scenario lg_scaling static expression ""
+scenario temp_sweep static expression ""

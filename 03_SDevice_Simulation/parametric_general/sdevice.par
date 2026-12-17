@@ -1,0 +1,49 @@
+#define ParFileDir .
+
+Material="Metal" {
+  #includeext "ParFileDir/Metal.par"
+}
+Material="PolySi" {
+  #includeext "ParFileDir/PolySi.par"
+  ConstantMobility:
+  {
+    mumax = 1.4170e+03 , @Mu_p_max@
+    Exponent = 2.5 , 2.2
+    mutunnel = 0.05 , 0.05
+  }
+  DopingDependence:
+  {
+    formula = 1 , 1
+    mumin1 = 52.2 , 40.0
+    mumin2 = 52.2 , 0.0000e+00
+    mu1 = 43.4 , 22.0
+    Pc = 0.0000e+00 , 9.2300e+16
+    Cr = 9.6800e+16 , 2.2300e+17
+    Cs = 3.4300e+20 , 6.1000e+20
+    alpha = 0.68 , 0.719
+    beta = 2 , 2
+  }
+  HighFieldSaturation:
+  {
+    vsat0 = 1.0700e+07 , 1.9500e+07
+    vsatexp = 0.87 , 0.52
+  }
+  HurkxTrapAssistedTunneling {
+    mt = 0.08 , 0.08
+  }
+  Scharfetter {
+    taumin = 0.0, 0.0
+    taumax = 1.0e-10, 1.0e-10
+  }
+  Band2BandTunneling {
+    A2    = @B2B_A2@
+    B2    = @B2B_B2@
+    dDist = 1.0000e-07
+  }
+}
+Material="SiO2" {
+  #includeext "ParFileDir/SiO2.par"
+}
+Material="Silicon" {
+  #includeext "ParFileDir/Silicon.par"
+}

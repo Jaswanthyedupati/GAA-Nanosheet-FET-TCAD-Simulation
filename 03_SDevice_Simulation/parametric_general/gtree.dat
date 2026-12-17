@@ -1,0 +1,250 @@
+# Copyright (C) 1994-2019 Synopsys Inc.
+# swbtree vcurrent
+
+# --- simulation flow
+sde sde "" {}
+sde Lg "1.0" {0.1 0.3 0.6 0.8 1.0}
+sde Lsd "0.05" {}
+sde W_NS1 "0.1266" {}
+sde T_NS1 "0.0083" {}
+sde W_NS2 "0.0966" {}
+sde T_NS2 "0.0070" {}
+sde Tox "0.0083" {}
+sde Tgap "0.0400" {}
+sde Tgate "0.0200" {}
+sde NA_JL "1.0e18" {}
+sdevice sdevice "" {}
+sdevice TempK "300.15" {300.15 323.15 348.15 373.15 398.15 423.15 448.15 473.15}
+sdevice Vg_start "0.0" {0.0 2.0}
+sdevice Vg_end "-5.0" {}
+sdevice Vg_maxstep "0.020" {0.006 0.020}
+sdevice Rsd_contact "28500" {}
+sdevice Qfixed "1.28e12" {}
+sdevice Dit_mid "1.25e12" {}
+sdevice Dit_edge "3.8e12" {}
+sdevice Mu_p_max "260.0" {}
+sdevice B2B_A2 "3.5e20" {}
+sdevice B2B_B2 "1.13e7" {}
+svisual svisual "" {}
+# --- variables
+# --- scenarios and parameter specs
+scenario default Lg ""
+scenario default TempK ""
+scenario default Vg_start ""
+scenario default Vg_maxstep ""
+scenario lg_scaling Lg ""
+scenario lg_scaling TempK ""
+scenario lg_scaling Vg_start ""
+scenario lg_scaling Vg_maxstep ""
+scenario temp_sweep Lg ""
+scenario temp_sweep TempK ""
+scenario temp_sweep Vg_start ""
+scenario temp_sweep Vg_maxstep ""
+# --- simulation tree
+0 1 0 {} {default lg_scaling temp_sweep} 0
+1 2 1 {0.1} {default lg_scaling} 0
+2 3 2 {0.05} {default lg_scaling} 0
+3 4 3 {0.1266} {default lg_scaling} 0
+4 5 4 {0.0083} {default lg_scaling} 0
+5 6 5 {0.0966} {default lg_scaling} 0
+6 7 6 {0.0070} {default lg_scaling} 0
+7 8 7 {0.0083} {default lg_scaling} 0
+8 9 8 {0.0400} {default lg_scaling} 0
+9 10 9 {0.0200} {default lg_scaling} 0
+10 11 10 {1.0e18} {default lg_scaling} 0
+11 12 11 {} {default lg_scaling} 0
+12 13 12 {300.15} {default lg_scaling} 0
+13 14 13 {0.0} {default lg_scaling} 0
+14 15 14 {-5.0} {default lg_scaling} 0
+15 16 15 {0.006} {default lg_scaling} 0
+16 17 16 {28500} {default lg_scaling} 0
+17 18 17 {1.28e12} {default lg_scaling} 0
+18 19 18 {1.25e12} {default lg_scaling} 0
+19 20 19 {3.8e12} {default lg_scaling} 0
+20 21 20 {260.0} {default lg_scaling} 0
+21 22 21 {3.5e20} {default lg_scaling} 0
+22 23 22 {1.13e7} {default lg_scaling} 0
+1 24 1 {0.3} {default lg_scaling} 0
+2 25 24 {0.05} {default lg_scaling} 0
+3 26 25 {0.1266} {default lg_scaling} 0
+4 27 26 {0.0083} {default lg_scaling} 0
+5 28 27 {0.0966} {default lg_scaling} 0
+6 29 28 {0.0070} {default lg_scaling} 0
+7 30 29 {0.0083} {default lg_scaling} 0
+8 31 30 {0.0400} {default lg_scaling} 0
+9 32 31 {0.0200} {default lg_scaling} 0
+10 33 32 {1.0e18} {default lg_scaling} 0
+11 34 33 {} {default lg_scaling} 0
+12 35 34 {300.15} {default lg_scaling} 0
+13 36 35 {0.0} {default lg_scaling} 0
+14 37 36 {-5.0} {default lg_scaling} 0
+15 38 37 {0.006} {default lg_scaling} 0
+16 39 38 {28500} {default lg_scaling} 0
+17 40 39 {1.28e12} {default lg_scaling} 0
+18 41 40 {1.25e12} {default lg_scaling} 0
+19 42 41 {3.8e12} {default lg_scaling} 0
+20 43 42 {260.0} {default lg_scaling} 0
+21 44 43 {3.5e20} {default lg_scaling} 0
+22 45 44 {1.13e7} {default lg_scaling} 0
+1 46 1 {0.6} {default lg_scaling} 0
+2 47 46 {0.05} {default lg_scaling} 0
+3 48 47 {0.1266} {default lg_scaling} 0
+4 49 48 {0.0083} {default lg_scaling} 0
+5 50 49 {0.0966} {default lg_scaling} 0
+6 51 50 {0.0070} {default lg_scaling} 0
+7 52 51 {0.0083} {default lg_scaling} 0
+8 53 52 {0.0400} {default lg_scaling} 0
+9 54 53 {0.0200} {default lg_scaling} 0
+10 55 54 {1.0e18} {default lg_scaling} 0
+11 56 55 {} {default lg_scaling} 0
+12 57 56 {300.15} {default lg_scaling} 0
+13 58 57 {0.0} {default lg_scaling} 0
+14 59 58 {-5.0} {default lg_scaling} 0
+15 60 59 {0.006} {default lg_scaling} 0
+16 61 60 {28500} {default lg_scaling} 0
+17 62 61 {1.28e12} {default lg_scaling} 0
+18 63 62 {1.25e12} {default lg_scaling} 0
+19 64 63 {3.8e12} {default lg_scaling} 0
+20 65 64 {260.0} {default lg_scaling} 0
+21 66 65 {3.5e20} {default lg_scaling} 0
+22 67 66 {1.13e7} {default lg_scaling} 0
+1 68 1 {0.8} {default lg_scaling} 0
+2 69 68 {0.05} {default lg_scaling} 0
+3 70 69 {0.1266} {default lg_scaling} 0
+4 71 70 {0.0083} {default lg_scaling} 0
+5 72 71 {0.0966} {default lg_scaling} 0
+6 73 72 {0.0070} {default lg_scaling} 0
+7 74 73 {0.0083} {default lg_scaling} 0
+8 75 74 {0.0400} {default lg_scaling} 0
+9 76 75 {0.0200} {default lg_scaling} 0
+10 77 76 {1.0e18} {default lg_scaling} 0
+11 78 77 {} {default lg_scaling} 0
+12 79 78 {300.15} {default lg_scaling} 0
+13 80 79 {0.0} {default lg_scaling} 0
+14 81 80 {-5.0} {default lg_scaling} 0
+15 82 81 {0.006} {default lg_scaling} 0
+16 83 82 {28500} {default lg_scaling} 0
+17 84 83 {1.28e12} {default lg_scaling} 0
+18 85 84 {1.25e12} {default lg_scaling} 0
+19 86 85 {3.8e12} {default lg_scaling} 0
+20 87 86 {260.0} {default lg_scaling} 0
+21 88 87 {3.5e20} {default lg_scaling} 0
+22 89 88 {1.13e7} {default lg_scaling} 0
+1 90 1 {1.0} {default lg_scaling temp_sweep} 0
+2 91 90 {0.05} {default lg_scaling temp_sweep} 0
+3 92 91 {0.1266} {default lg_scaling temp_sweep} 0
+4 93 92 {0.0083} {default lg_scaling temp_sweep} 0
+5 94 93 {0.0966} {default lg_scaling temp_sweep} 0
+6 95 94 {0.0070} {default lg_scaling temp_sweep} 0
+7 96 95 {0.0083} {default lg_scaling temp_sweep} 0
+8 97 96 {0.0400} {default lg_scaling temp_sweep} 0
+9 98 97 {0.0200} {default lg_scaling temp_sweep} 0
+10 99 98 {1.0e18} {default lg_scaling temp_sweep} 0
+11 100 99 {} {default lg_scaling} 0
+12 101 100 {300.15} {default lg_scaling} 0
+13 102 101 {0.0} {default lg_scaling} 0
+14 103 102 {-5.0} {default lg_scaling} 0
+15 104 103 {0.006} {default lg_scaling} 0
+16 105 104 {28500} {default lg_scaling} 0
+17 106 105 {1.28e12} {default lg_scaling} 0
+18 107 106 {1.25e12} {default lg_scaling} 0
+19 108 107 {3.8e12} {default lg_scaling} 0
+20 109 108 {260.0} {default lg_scaling} 0
+21 110 109 {3.5e20} {default lg_scaling} 0
+22 111 110 {1.13e7} {default lg_scaling} 0
+11 112 99 {} {default temp_sweep} 0
+12 113 112 {323.15} {default temp_sweep} 0
+13 114 113 {2.0} {default temp_sweep} 0
+14 115 114 {-5.0} {default temp_sweep} 0
+15 116 115 {0.020} {default temp_sweep} 0
+16 117 116 {28500} {default temp_sweep} 0
+17 118 117 {1.28e12} {default temp_sweep} 0
+18 119 118 {1.25e12} {default temp_sweep} 0
+19 120 119 {3.8e12} {default temp_sweep} 0
+20 121 120 {260.0} {default temp_sweep} 0
+21 122 121 {3.5e20} {default temp_sweep} 0
+22 123 122 {1.13e7} {default temp_sweep} 0
+11 124 99 {} {default temp_sweep} 0
+12 125 124 {348.15} {default temp_sweep} 0
+13 126 125 {2.0} {default temp_sweep} 0
+14 127 126 {-5.0} {default temp_sweep} 0
+15 128 127 {0.020} {default temp_sweep} 0
+16 129 128 {28500} {default temp_sweep} 0
+17 130 129 {1.28e12} {default temp_sweep} 0
+18 131 130 {1.25e12} {default temp_sweep} 0
+19 132 131 {3.8e12} {default temp_sweep} 0
+20 133 132 {260.0} {default temp_sweep} 0
+21 134 133 {3.5e20} {default temp_sweep} 0
+22 135 134 {1.13e7} {default temp_sweep} 0
+11 136 99 {} {default temp_sweep} 0
+12 137 136 {373.15} {default temp_sweep} 0
+13 138 137 {2.0} {default temp_sweep} 0
+14 139 138 {-5.0} {default temp_sweep} 0
+15 140 139 {0.020} {default temp_sweep} 0
+16 141 140 {28500} {default temp_sweep} 0
+17 142 141 {1.28e12} {default temp_sweep} 0
+18 143 142 {1.25e12} {default temp_sweep} 0
+19 144 143 {3.8e12} {default temp_sweep} 0
+20 145 144 {260.0} {default temp_sweep} 0
+21 146 145 {3.5e20} {default temp_sweep} 0
+22 147 146 {1.13e7} {default temp_sweep} 0
+11 148 99 {} {default temp_sweep} 0
+12 149 148 {398.15} {default temp_sweep} 0
+13 150 149 {2.0} {default temp_sweep} 0
+14 151 150 {-5.0} {default temp_sweep} 0
+15 152 151 {0.020} {default temp_sweep} 0
+16 153 152 {28500} {default temp_sweep} 0
+17 154 153 {1.28e12} {default temp_sweep} 0
+18 155 154 {1.25e12} {default temp_sweep} 0
+19 156 155 {3.8e12} {default temp_sweep} 0
+20 157 156 {260.0} {default temp_sweep} 0
+21 158 157 {3.5e20} {default temp_sweep} 0
+22 159 158 {1.13e7} {default temp_sweep} 0
+11 160 99 {} {default temp_sweep} 0
+12 161 160 {423.15} {default temp_sweep} 0
+13 162 161 {2.0} {default temp_sweep} 0
+14 163 162 {-5.0} {default temp_sweep} 0
+15 164 163 {0.020} {default temp_sweep} 0
+16 165 164 {28500} {default temp_sweep} 0
+17 166 165 {1.28e12} {default temp_sweep} 0
+18 167 166 {1.25e12} {default temp_sweep} 0
+19 168 167 {3.8e12} {default temp_sweep} 0
+20 169 168 {260.0} {default temp_sweep} 0
+21 170 169 {3.5e20} {default temp_sweep} 0
+22 171 170 {1.13e7} {default temp_sweep} 0
+11 172 99 {} {default temp_sweep} 0
+12 173 172 {448.15} {default temp_sweep} 0
+13 174 173 {2.0} {default temp_sweep} 0
+14 175 174 {-5.0} {default temp_sweep} 0
+15 176 175 {0.020} {default temp_sweep} 0
+16 177 176 {28500} {default temp_sweep} 0
+17 178 177 {1.28e12} {default temp_sweep} 0
+18 179 178 {1.25e12} {default temp_sweep} 0
+19 180 179 {3.8e12} {default temp_sweep} 0
+20 181 180 {260.0} {default temp_sweep} 0
+21 182 181 {3.5e20} {default temp_sweep} 0
+22 183 182 {1.13e7} {default temp_sweep} 0
+11 184 99 {} {default temp_sweep} 0
+12 185 184 {473.15} {default temp_sweep} 0
+13 186 185 {2.0} {default temp_sweep} 0
+14 187 186 {-5.0} {default temp_sweep} 0
+15 188 187 {0.020} {default temp_sweep} 0
+16 189 188 {28500} {default temp_sweep} 0
+17 190 189 {1.28e12} {default temp_sweep} 0
+18 191 190 {1.25e12} {default temp_sweep} 0
+19 192 191 {3.8e12} {default temp_sweep} 0
+20 193 192 {260.0} {default temp_sweep} 0
+21 194 193 {3.5e20} {default temp_sweep} 0
+22 195 194 {1.13e7} {default temp_sweep} 0
+23 196 23 {} {default lg_scaling} 0
+23 197 45 {} {default lg_scaling} 0
+23 198 67 {} {default lg_scaling} 0
+23 199 89 {} {default lg_scaling} 0
+23 200 111 {} {default lg_scaling} 0
+23 201 123 {} {default temp_sweep} 0
+23 202 135 {} {default temp_sweep} 0
+23 203 147 {} {default temp_sweep} 0
+23 204 159 {} {default temp_sweep} 0
+23 205 171 {} {default temp_sweep} 0
+23 206 183 {} {default temp_sweep} 0
+23 207 195 {} {default temp_sweep} 0

@@ -1,0 +1,2 @@
+# Track binary Synopsys TDR structure, mesh, and field snapshots with Git LFS
+*.tdr filter=lfs diff=lfs merge=lfs -text

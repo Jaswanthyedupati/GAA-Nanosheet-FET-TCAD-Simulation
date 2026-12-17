@@ -1,0 +1,51 @@
+# Copyright (C) 1994-2019 Synopsys Inc.
+# swbtree vcurrent
+
+# --- simulation flow
+sde sde "" {}
+sde Lg "1.0" {}
+sde Lsd "0.05" {}
+sde W_NS1 "0.1266" {}
+sde T_NS1 "0.0083" {}
+sde W_NS2 "0.0966" {}
+sde T_NS2 "0.0070" {}
+sde Tox "0.0083" {}
+sde Tgap "0.0400" {}
+sde Tgate "0.0200" {}
+sde NA_JL "1.0e18" {}
+sdevice sdevice "" {}
+sdevice TempK "300.15" {}
+sdevice Vd_end "-5.0" {}
+sdevice Rsd_contact "28500" {}
+sdevice Qfixed "1.28e12" {}
+sdevice Dit_mid "1.25e12" {}
+sdevice Dit_edge "3.8e12" {}
+sdevice Mu_p_max "260.0" {}
+sdevice B2B_A2 "3.5e20" {}
+sdevice B2B_B2 "1.13e7" {}
+svisual svisual "" {}
+# --- variables
+# --- scenarios and parameter specs
+# --- simulation tree
+0 1 0 {} {default} 0
+1 2 1 {1.0} {default} 0
+2 3 2 {0.05} {default} 0
+3 4 3 {0.1266} {default} 0
+4 5 4 {0.0083} {default} 0
+5 6 5 {0.0966} {default} 0
+6 7 6 {0.0070} {default} 0
+7 8 7 {0.0083} {default} 0
+8 9 8 {0.0400} {default} 0
+9 10 9 {0.0200} {default} 0
+10 11 10 {1.0e18} {default} 0
+11 12 11 {} {default} 0
+12 13 12 {300.15} {default} 0
+13 14 13 {-5.0} {default} 0
+14 15 14 {28500} {default} 0
+15 16 15 {1.28e12} {default} 0
+16 17 16 {1.25e12} {default} 0
+17 18 17 {3.8e12} {default} 0
+18 19 18 {260.0} {default} 0
+19 20 19 {3.5e20} {default} 0
+20 21 20 {1.13e7} {default} 0
+21 22 21 {} {default} 0

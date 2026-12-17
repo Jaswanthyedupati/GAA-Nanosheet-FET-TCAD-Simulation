@@ -1,0 +1,6 @@
+set WB_tool(sdevice,input,parameter,common) 1
+set WB_tool(sdevice,parallel,activate) 1
+set WB_tool(sdevice,parallel,max_mode) user
+set WB_tool(sdevice,parallel,max_threads) 4
+set WB_tool(sdevice,parallel,mode) user
+set WB_tool(sdevice,parallel,threads) 4

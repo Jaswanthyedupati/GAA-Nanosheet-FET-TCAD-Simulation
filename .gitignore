@@ -1,0 +1,39 @@
+# Synopsys proprietary material libraries & preprocessed copies
+Metal.par
+PolySi.par
+SiO2.par
+Silicon.par
+pp*_des.par
+
+# SWB logs, job control, status, caches, and temporary scratch files
+*.log
+*.log.BAK
+*.out
+*.job
+*.err
+*.sta
+*.sav
+*.BAK
+cmlog.txt
+glog.txt
+gsummary.txt
+gcomments.dat
+gvars.dat
+gbookmarks_*
+SWB_layout*
+.database
+.history
+.status
+.organization
+.project
+sv_report_crash_*.log
+SVisualTcl.log*
+Pre_bias_*.plt
+n*_des.plt
+
+# Python & OS artifacts
+__pycache__/
+*.pyc
+.venv/
+.DS_Store
+Thumbs.db
